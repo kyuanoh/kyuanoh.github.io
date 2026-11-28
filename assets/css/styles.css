@@ -213,7 +213,7 @@ b {
 
 .onepage-hero {
   display: grid;
-  grid-template-columns: 228px minmax(0, 1fr);
+  grid-template-columns: 280px minmax(0, 1fr);
   gap: 44px;
   align-items: stretch;
 }
