@@ -587,6 +587,7 @@ b {
 .onepage-publications p strong {
   color: var(--text);
   text-decoration: underline;
+  text-decoration-color: #808080;
   text-decoration-thickness: 1px;
   text-underline-offset: 3px;
 }
@@ -787,7 +788,7 @@ b {
 
 .onepage-box h2::after {
   align-self: baseline;
-  transform: translateY(-0.27em);
+  transform: translateY(-0.246em);
 }
 
 .year-label::after {
@@ -854,9 +855,9 @@ html {
   text-size-adjust: 100%;
 }
 
-/* "Full Publications / Full Awards": deep navy, semibold, with a quiet chevron */
+/* "Full Publications / Full Awards": ink, semibold, with a quiet chevron */
 .text-link {
-  color: var(--accent);
+  color: var(--text);
   font-weight: 600;
 }
 
@@ -866,11 +867,14 @@ html {
   margin-left: 0.32em;
   font-variant: normal;
   font-weight: 400;
-  transform: translateY(-0.04em);
+  transform: translateY(-0.02em);
 }
 
-/* The full-list link is set smaller than the heading, so on a shared baseline
-   its small caps sit ~1.4px below the hairline. Lift it onto the rule's centre. */
+/* Heading, hairline, link and chevron share one optical centre, measured
+   from Source Serif 4: small caps are 0.545em tall (centre 0.2725em), the
+   "›" glyph spans 0.05–0.455em (centre 0.2525em). The hairline's centre is
+   set on the 19.2px heading's small-cap centre; the 16.64px link is lifted
+   by the difference so its small caps and chevron land on the same line. */
 .section-heading-row .text-link {
-  transform: translateY(-0.08em);
+  transform: translateY(-0.042em);
 }
