@@ -853,3 +853,18 @@ html {
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
 }
+
+/* "Full Publications / Full Awards": deep navy, semibold, with a quiet chevron */
+.text-link {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.text-link::after {
+  content: "\203A";
+  display: inline-block;
+  margin-left: 0.32em;
+  font-variant: normal;
+  font-weight: 400;
+  transform: translateY(-0.04em);
+}
