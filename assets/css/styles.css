@@ -868,3 +868,9 @@ html {
   font-weight: 400;
   transform: translateY(-0.04em);
 }
+
+/* The full-list link is set smaller than the heading, so on a shared baseline
+   its small caps sit ~1.4px below the hairline. Lift it onto the rule's centre. */
+.section-heading-row .text-link {
+  transform: translateY(-0.08em);
+}
