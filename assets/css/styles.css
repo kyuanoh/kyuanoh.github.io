@@ -878,3 +878,35 @@ html {
 .section-heading-row .text-link {
   transform: translateY(-0.042em);
 }
+
+/* Section titles a touch larger (1.2rem -> 1.3rem).
+   The Google Fonts build of Source Serif 4 has no small-cap glyphs, so the
+   browser draws them as capitals at 70%: cap height 0.67em x 0.7 = 0.469em,
+   centre 0.2345em. Rule, link and chevron are set on that centre. */
+.onepage-box h2 {
+  font-size: 1.3rem;
+}
+
+.onepage-box h2::after {
+  transform: translateY(-0.21em);
+}
+
+/* Full-list links share the navigation size (1.1rem = 17.6px).
+   Their drawn caps centre at 4.13px; lift 0.75px onto the rule (4.88px). */
+.text-link {
+  font-size: 1.1rem;
+}
+
+.section-heading-row .text-link {
+  transform: translateY(-0.043em);
+}
+
+/* The chevron glyph sits higher than the shrunken capitals; settle it. */
+.text-link::after {
+  transform: translateY(0.026em);
+}
+
+/* Top navigation a touch larger to keep pace with the section titles. */
+.onepage-nav {
+  font-size: 1.1rem;
+}
