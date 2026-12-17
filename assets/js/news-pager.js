@@ -5,7 +5,7 @@
   if (!newsList || !pager) return;
 
   const items = [...newsList.querySelectorAll('article')];
-  const pageSize = 6;
+  const pageSize = 5;
   const totalPages = Math.ceil(items.length / pageSize);
   const status = pager.querySelector('[data-news-status]');
   const prev = pager.querySelector('[data-news-prev]');
