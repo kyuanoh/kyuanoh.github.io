@@ -21,6 +21,21 @@
     status.textContent = `${page + 1} / ${totalPages}`;
     };
 
+  // Keep the list as tall as its tallest page, so a short last page does not
+  // pull the pager and every section below it upward.
+  const lockHeight = () => {
+    const current = page;
+    newsList.style.minHeight = '';
+    let tallest = 0;
+    for (page = 0; page < totalPages; page += 1) {
+      render();
+      tallest = Math.max(tallest, newsList.offsetHeight);
+    }
+    page = current;
+    render();
+    newsList.style.minHeight = `${tallest}px`;
+  };
+
   prev.addEventListener('click', () => {
     page = Math.max(0, page - 1);
     render();
@@ -32,4 +47,7 @@
   });
 
   render();
+  lockHeight();
+  window.addEventListener('resize', lockHeight);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(lockHeight);
 })();

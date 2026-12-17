@@ -910,3 +910,9 @@ html {
 .onepage-nav {
   font-size: 1.1rem;
 }
+
+/* The pager locks the list to its tallest page; keep items packed at the top
+   instead of letting the grid stretch rows into that space. */
+.news-list-onepage {
+  align-content: start;
+}
