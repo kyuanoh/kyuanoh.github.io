@@ -486,7 +486,7 @@ b {
   align-items: baseline;
   justify-content: space-between;
   gap: 24px;
-  margin-bottom: 3px;
+  margin-bottom: 6px;
 }
 
 .item-heading-row span,
